@@ -22,3 +22,6 @@
 [submodule "web/reforma"]
 	path = web/reforma
 	url = https://github.com/kuzminklk/reforma
+[submodule "web/day-night"]
+	path = web/day-night
+	url = git@github.com:kuzminklk/day-night.git
