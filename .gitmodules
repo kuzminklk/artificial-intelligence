@@ -25,3 +25,31 @@
 [submodule "web/day-night"]
 	path = web/day-night
 	url = git@github.com:kuzminklk/day-night.git
+[submodule "web/mell"]
+	path = web/mell
+	url = git@github.com:kuzminklk/mell.git
+	branch = main
+[submodule "web/brows"]
+	path = web/brows
+	url = git@github.com:kuzminklk/brows.git
+	branch = main
+[submodule "web/tavkor"]
+	path = web/tavkor
+	url = git@github.com:kuzminklk/tavkor-plus.git
+	branch = main
+[submodule "web/rubens"]
+	path = web/rubens
+	url = git@github.com:kuzminklk/rubens.git
+	branch = main
+[submodule "web/tourist-volkovysk"]
+	path = web/tourist-volkovysk
+	url = git@github.com:kuzminklk/tourist-volkovysk.git
+	branch = main
+[submodule "web/legal-consultation"]
+	path = web/legal-consultation
+	url = git@github.com:kuzminklk/accounting-volkovysk.git
+	branch = main
+[submodule "web/happy-people"]
+	path = web/happy-people
+	url = git@github.com:kuzminklk/happy-people.git
+	branch = main
