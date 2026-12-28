@@ -53,3 +53,7 @@
 	path = web/happy-people
 	url = git@github.com:kuzminklk/happy-people.git
 	branch = main
+[submodule "web/telegram/arcanum"]
+	path = web/telegram/arcanum
+	url = git@github.com:kuzminklk/arcanum.git
+	branch = main
