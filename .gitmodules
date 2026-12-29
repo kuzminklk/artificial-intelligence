@@ -61,3 +61,7 @@
 	path = web/wheel
 	url = git@github.com:kuzminklk/wheel.git
 	branch = main
+[submodule "web/furniture"]
+	path = web/furniture
+	url = git@github.com:kuzminklk/furniture.git
+	branch = main
